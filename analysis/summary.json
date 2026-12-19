@@ -1,0 +1,128 @@
+{
+  "completed": 335,
+  "calls": 586,
+  "charged_tokens": 324801,
+  "caps": [
+    500000,
+    800,
+    14400
+  ],
+  "state": "halted",
+  "verified_pairs": 134,
+  "labels": {
+    "blind-recovery": 53,
+    "verified-reference": 81
+  },
+  "pairs_per_completed_case": 0.4,
+  "tokens_per_pair": 2423.9,
+  "calls_per_pair": 4.373,
+  "per_family": {
+    "0": {
+      "cases": 21,
+      "pairs": 2,
+      "rate": 0.095
+    },
+    "1": {
+      "cases": 21,
+      "pairs": 16,
+      "rate": 0.762
+    },
+    "2": {
+      "cases": 21,
+      "pairs": 0,
+      "rate": 0.0
+    },
+    "3": {
+      "cases": 21,
+      "pairs": 8,
+      "rate": 0.381
+    },
+    "4": {
+      "cases": 21,
+      "pairs": 10,
+      "rate": 0.476
+    },
+    "5": {
+      "cases": 21,
+      "pairs": 12,
+      "rate": 0.571
+    },
+    "6": {
+      "cases": 21,
+      "pairs": 0,
+      "rate": 0.0
+    },
+    "7": {
+      "cases": 20,
+      "pairs": 15,
+      "rate": 0.75
+    },
+    "8": {
+      "cases": 21,
+      "pairs": 9,
+      "rate": 0.429
+    },
+    "9": {
+      "cases": 21,
+      "pairs": 6,
+      "rate": 0.286
+    },
+    "10": {
+      "cases": 21,
+      "pairs": 1,
+      "rate": 0.048
+    },
+    "11": {
+      "cases": 21,
+      "pairs": 12,
+      "rate": 0.571
+    },
+    "12": {
+      "cases": 21,
+      "pairs": 6,
+      "rate": 0.286
+    },
+    "13": {
+      "cases": 21,
+      "pairs": 9,
+      "rate": 0.429
+    },
+    "14": {
+      "cases": 21,
+      "pairs": 16,
+      "rate": 0.762
+    },
+    "15": {
+      "cases": 21,
+      "pairs": 12,
+      "rate": 0.571
+    }
+  },
+  "witness_diff_fields": {
+    "(1,)": 28,
+    "(0,)": 65,
+    "(0, 1)": 41
+  },
+  "failure_class_tags_overlapping": {
+    "constant-set-diff": 94,
+    "b/t-assign-diff": 55,
+    "op-count-diff:==": 50,
+    "guard-count-diff": 39,
+    "op-count-diff:!=": 39,
+    "op-count-diff:+": 38,
+    "op-count-diff:^": 37,
+    "op-count-diff:&": 37,
+    "op-count-diff:<": 30,
+    "op-count-diff:>": 23,
+    "op-count-diff:*": 16,
+    "op-count-diff:<=": 7,
+    "op-count-diff:-": 6,
+    "op-count-diff:<<": 4,
+    "op-count-diff:>>": 3,
+    "op-count-diff:|": 2
+  },
+  "unique_source_sha": 134,
+  "checked_per_pair": [
+    2144
+  ]
+}

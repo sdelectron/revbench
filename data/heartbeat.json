@@ -1,0 +1,1 @@
+{"utc": "2026-12-19T15:21:39.614057+00:00", "state": "halted", "model": "qwen4a3b", "target": "f1335", "pid": 32812, "charged": 324801, "calls": 586, "verified_pairs": 134, "completed": 335, "caps": [500000, 800, 14400], "stop_utc": "2026-12-19T16:37:39.559425+00:00", "operator": "STOP"}

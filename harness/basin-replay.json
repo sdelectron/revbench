@@ -1,0 +1,504 @@
+{
+ "cap": 5000,
+ "interpreter_checked": 132,
+ "results": [
+  {
+   "model": "qwen4a3b",
+   "job": "f03",
+   "pool": [
+    {
+     "n": 0,
+     "errors": 530,
+     "a": 530,
+     "b": 487,
+     "class": "regressing_informative",
+     "unique_probes": 70,
+     "field_win": false,
+     "delta": 419,
+     "basin": "a95a34807b0a"
+    },
+    {
+     "n": 1,
+     "errors": 355,
+     "a": 126,
+     "b": 298,
+     "class": "regressing_informative",
+     "unique_probes": 0,
+     "field_win": false,
+     "delta": 244,
+     "basin": "fc1acae02b68"
+    },
+    {
+     "n": 2,
+     "errors": 111,
+     "a": 111,
+     "b": 95,
+     "class": "incumbent",
+     "unique_probes": 0,
+     "field_win": false,
+     "delta": 0,
+     "basin": "517584beb214"
+    }
+   ],
+   "retained": 3,
+   "evaluations": 3343,
+   "seconds": 32.87,
+   "best_child_errors": 110,
+   "best_child_from_regression": true,
+   "solved_visible": false,
+   "private_errors": null,
+   "edits": null,
+   "from_regression": null,
+   "blind_later_samples": 1,
+   "blind_later_solved": false,
+   "blind_later_tokens": 598,
+   "blind_later_seconds": 2.8
+  },
+  {
+   "model": "qwen4a3b",
+   "job": "f12",
+   "pool": [
+    {
+     "n": 0,
+     "errors": 308,
+     "a": 307,
+     "b": 261,
+     "class": "incumbent",
+     "unique_probes": 0,
+     "field_win": false,
+     "delta": 0,
+     "basin": "109e1a68d369"
+    },
+    {
+     "n": 1,
+     "errors": 313,
+     "a": 53,
+     "b": 304,
+     "class": "regressing_informative",
+     "unique_probes": 35,
+     "field_win": true,
+     "delta": 5,
+     "basin": "4ab2416a25ae"
+    },
+    {
+     "n": 2,
+     "errors": 309,
+     "a": 307,
+     "b": 300,
+     "class": "regressing_informative",
+     "unique_probes": 0,
+     "field_win": false,
+     "delta": 1,
+     "basin": "b4eefa9d5823"
+    }
+   ],
+   "retained": 3,
+   "evaluations": 505,
+   "seconds": 4.77,
+   "best_child_errors": 0,
+   "best_child_from_regression": true,
+   "solved_visible": true,
+   "private_errors": 0,
+   "edits": 2,
+   "from_regression": true,
+   "blind_later_samples": 1,
+   "blind_later_solved": true,
+   "blind_later_tokens": 573,
+   "blind_later_seconds": 2.8
+  },
+  {
+   "model": "qwen4a3b",
+   "job": "f30",
+   "pool": [
+    {
+     "n": 0,
+     "errors": 598,
+     "a": 139,
+     "b": 496,
+     "class": "regressing_informative",
+     "unique_probes": 0,
+     "field_win": false,
+     "delta": 269,
+     "basin": "fc1acae02b68"
+    },
+    {
+     "n": 1,
+     "errors": 329,
+     "a": 105,
+     "b": 295,
+     "class": "incumbent",
+     "unique_probes": 0,
+     "field_win": false,
+     "delta": 0,
+     "basin": "e3573c68c768"
+    },
+    {
+     "n": 2,
+     "errors": 600,
+     "a": 364,
+     "b": 517,
+     "class": "regressing_informative",
+     "unique_probes": 0,
+     "field_win": false,
+     "delta": 271,
+     "basin": "c77d26cc4681"
+    }
+   ],
+   "retained": 3,
+   "evaluations": 2144,
+   "seconds": 20.74,
+   "best_child_errors": 81,
+   "best_child_from_regression": true,
+   "solved_visible": false,
+   "private_errors": null,
+   "edits": null,
+   "from_regression": null,
+   "blind_later_samples": 1,
+   "blind_later_solved": false,
+   "blind_later_tokens": 601,
+   "blind_later_seconds": 2.9
+  },
+  {
+   "model": "gemma4",
+   "job": "f06",
+   "pool": [
+    {
+     "n": 0,
+     "errors": 600,
+     "a": 600,
+     "b": 551,
+     "class": "incumbent",
+     "unique_probes": 0,
+     "field_win": false,
+     "delta": 0,
+     "basin": "1116eaeea071"
+    },
+    {
+     "n": 1,
+     "errors": 600,
+     "a": 600,
+     "b": 551,
+     "class": "dominated",
+     "unique_probes": 0,
+     "field_win": false,
+     "delta": 0,
+     "basin": "1116eaeea071"
+    },
+    {
+     "n": 2,
+     "errors": 600,
+     "a": 600,
+     "b": 496,
+     "class": "regressing_informative",
+     "unique_probes": 0,
+     "field_win": true,
+     "delta": 0,
+     "basin": "aa83eb455185"
+    }
+   ],
+   "retained": 2,
+   "evaluations": 1086,
+   "seconds": 9.07,
+   "best_child_errors": 0,
+   "best_child_from_regression": true,
+   "solved_visible": true,
+   "private_errors": 0,
+   "edits": 2,
+   "from_regression": true,
+   "blind_later_samples": 4,
+   "blind_later_solved": true,
+   "blind_later_tokens": 2549,
+   "blind_later_seconds": 4.4
+  },
+  {
+   "model": "gemma4",
+   "job": "f09",
+   "pool": [
+    {
+     "n": 2,
+     "errors": 599,
+     "a": 599,
+     "b": 58,
+     "class": "incumbent",
+     "unique_probes": 0,
+     "field_win": false,
+     "delta": 0,
+     "basin": "efe6c4353f84"
+    }
+   ],
+   "retained": 1,
+   "evaluations": 0,
+   "seconds": 0.0,
+   "best_child_errors": null,
+   "best_child_from_regression": null,
+   "solved_visible": false,
+   "private_errors": null,
+   "edits": null,
+   "from_regression": null,
+   "blind_later_samples": 5,
+   "blind_later_solved": false,
+   "blind_later_tokens": 5107,
+   "blind_later_seconds": 17.9
+  },
+  {
+   "model": "gemma4",
+   "job": "f12",
+   "pool": [
+    {
+     "n": 0,
+     "errors": 600,
+     "a": 599,
+     "b": 553,
+     "class": "incumbent",
+     "unique_probes": 0,
+     "field_win": false,
+     "delta": 0,
+     "basin": "2302610c1aec"
+    },
+    {
+     "n": 1,
+     "errors": 600,
+     "a": 599,
+     "b": 553,
+     "class": "dominated",
+     "unique_probes": 0,
+     "field_win": false,
+     "delta": 0,
+     "basin": "2302610c1aec"
+    },
+    {
+     "n": 2,
+     "errors": 600,
+     "a": 599,
+     "b": 553,
+     "class": "dominated",
+     "unique_probes": 0,
+     "field_win": false,
+     "delta": 0,
+     "basin": "2302610c1aec"
+    }
+   ],
+   "retained": 1,
+   "evaluations": 0,
+   "seconds": 0.0,
+   "best_child_errors": null,
+   "best_child_from_regression": null,
+   "solved_visible": false,
+   "private_errors": null,
+   "edits": null,
+   "from_regression": null,
+   "blind_later_samples": 5,
+   "blind_later_solved": false,
+   "blind_later_tokens": 2985,
+   "blind_later_seconds": 5.5
+  },
+  {
+   "model": "gemma4",
+   "job": "f19",
+   "pool": [
+    {
+     "n": 0,
+     "errors": 3,
+     "a": 3,
+     "b": 0,
+     "class": "incumbent",
+     "unique_probes": 0,
+     "field_win": false,
+     "delta": 0,
+     "basin": "1dd0c661f7fe"
+    },
+    {
+     "n": 1,
+     "errors": 3,
+     "a": 3,
+     "b": 0,
+     "class": "dominated",
+     "unique_probes": 0,
+     "field_win": false,
+     "delta": 0,
+     "basin": "1dd0c661f7fe"
+    },
+    {
+     "n": 2,
+     "errors": 3,
+     "a": 3,
+     "b": 0,
+     "class": "dominated",
+     "unique_probes": 0,
+     "field_win": false,
+     "delta": 0,
+     "basin": "1dd0c661f7fe"
+    }
+   ],
+   "retained": 1,
+   "evaluations": 0,
+   "seconds": 0.0,
+   "best_child_errors": null,
+   "best_child_from_regression": null,
+   "solved_visible": false,
+   "private_errors": null,
+   "edits": null,
+   "from_regression": null,
+   "blind_later_samples": 5,
+   "blind_later_solved": false,
+   "blind_later_tokens": 2972,
+   "blind_later_seconds": 5.4
+  },
+  {
+   "model": "gemma4",
+   "job": "f21",
+   "pool": [
+    {
+     "n": 0,
+     "errors": 377,
+     "a": 375,
+     "b": 349,
+     "class": "regressing_informative",
+     "unique_probes": 0,
+     "field_win": false,
+     "delta": 59,
+     "basin": "01ec845eee7d"
+    },
+    {
+     "n": 1,
+     "errors": 375,
+     "a": 375,
+     "b": 345,
+     "class": "regressing_informative",
+     "unique_probes": 0,
+     "field_win": false,
+     "delta": 57,
+     "basin": "e8c3050319c9"
+    },
+    {
+     "n": 2,
+     "errors": 318,
+     "a": 318,
+     "b": 293,
+     "class": "incumbent",
+     "unique_probes": 0,
+     "field_win": false,
+     "delta": 0,
+     "basin": "2cca01fc5045"
+    }
+   ],
+   "retained": 3,
+   "evaluations": 5000,
+   "seconds": 62.89,
+   "best_child_errors": 98,
+   "best_child_from_regression": true,
+   "solved_visible": false,
+   "private_errors": null,
+   "edits": null,
+   "from_regression": null,
+   "blind_later_samples": 5,
+   "blind_later_solved": false,
+   "blind_later_tokens": 3276,
+   "blind_later_seconds": 6.4
+  },
+  {
+   "model": "gemma4",
+   "job": "f27",
+   "pool": [
+    {
+     "n": 0,
+     "errors": 600,
+     "a": 599,
+     "b": 557,
+     "class": "incumbent",
+     "unique_probes": 0,
+     "field_win": false,
+     "delta": 0,
+     "basin": "2302610c1aec"
+    },
+    {
+     "n": 1,
+     "errors": 600,
+     "a": 599,
+     "b": 557,
+     "class": "dominated",
+     "unique_probes": 0,
+     "field_win": false,
+     "delta": 0,
+     "basin": "2302610c1aec"
+    },
+    {
+     "n": 2,
+     "errors": 600,
+     "a": 599,
+     "b": 326,
+     "class": "regressing_informative",
+     "unique_probes": 0,
+     "field_win": true,
+     "delta": 0,
+     "basin": "e10ea0e6e13b"
+    }
+   ],
+   "retained": 2,
+   "evaluations": 1786,
+   "seconds": 14.72,
+   "best_child_errors": 599,
+   "best_child_from_regression": true,
+   "solved_visible": false,
+   "private_errors": null,
+   "edits": null,
+   "from_regression": null,
+   "blind_later_samples": 5,
+   "blind_later_solved": false,
+   "blind_later_tokens": 3002,
+   "blind_later_seconds": 5.4
+  },
+  {
+   "model": "gemma4",
+   "job": "f36",
+   "pool": [
+    {
+     "n": 0,
+     "errors": 600,
+     "a": 598,
+     "b": 552,
+     "class": "incumbent",
+     "unique_probes": 0,
+     "field_win": false,
+     "delta": 0,
+     "basin": "b6ab5c124146"
+    },
+    {
+     "n": 1,
+     "errors": 600,
+     "a": 598,
+     "b": 552,
+     "class": "dominated",
+     "unique_probes": 0,
+     "field_win": false,
+     "delta": 0,
+     "basin": "b6ab5c124146"
+    },
+    {
+     "n": 2,
+     "errors": 600,
+     "a": 598,
+     "b": 552,
+     "class": "dominated",
+     "unique_probes": 0,
+     "field_win": false,
+     "delta": 0,
+     "basin": "b6ab5c124146"
+    }
+   ],
+   "retained": 1,
+   "evaluations": 0,
+   "seconds": 0.0,
+   "best_child_errors": null,
+   "best_child_from_regression": null,
+   "solved_visible": false,
+   "private_errors": null,
+   "edits": null,
+   "from_regression": null,
+   "blind_later_samples": 1,
+   "blind_later_solved": true,
+   "blind_later_tokens": 631,
+   "blind_later_seconds": 1.1
+  }
+ ]
+}
