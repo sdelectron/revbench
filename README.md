@@ -8,7 +8,58 @@ decompiled form, and runs original vs translation on thousands of inputs.
 Outputs match or they don't. Cost is reported beside every score, nulls are
 reported as nulls, and held-out cases decide scores.
 
-## Latest result: failure mining, 2026-12-19
+Revbench is an emerging, maintainer-led benchmark project. It does not claim
+wide adoption yet; the point is to make local coding-model evaluation
+reproducible enough that other maintainers can check, rerun, and extend it.
+
+## Latest bake-offs, 2026-12-22 to 2026-12-23
+
+Protocol for the 12-case blind arm unless noted: cases f03-f14, temperature
+0.8, seeds 1234/5678, one blind resample on failure, grammar-constrained JSON,
+thinking off, scored on 608 visible probes plus 512 held-out probes. These are
+small samples. They compare models under a stated protocol; they do not
+establish a population ranking.
+
+| Model / arm | Blind | First-shot | Tokens | Wall | Report |
+|---|---:|---:|---:|---:|---|
+| GLM-5.3-Flash Q4 | 10/12 | 9/12 | 8,958 | 931.9s | [report](reports/glm-5.3-flash-q4-bakeoff-2026-12-22.md) |
+| Mistral 5 Nano, raw prompt | 10/12 | 6/12 | 10,007 | 117s | [report](reports/mistral5-nano-four-arm-2026-12-23.md) |
+| Mistral 5 Nano, lean harness | 8/12 | 5/12 | 11,661 | 127s | [report](reports/mistral5-nano-four-arm-2026-12-23.md) |
+| Mistral 5 Nano, contrastive/lesson arm | 9/12 | 5/12 | 23,413 | 239s | [report](reports/mistral5-nano-four-arm-2026-12-23.md) |
+| Qwen3.8-Flash-Next IQ4_XS | 7/12 | 4/12 | 13,059 | 177.2s | [report](reports/qwen3.8-flash-next-iq4xs-bakeoff-2026-12-23.md) |
+| Qwen4 Le-Labs pack, Basalt protocol | 4/12 | 2/12 | 14,651 | 7.1s | [report](reports/qwen4-lelabs-ab-2026-12-23.md) |
+| Qwen4 stock pack, identical Basalt protocol | 2/12 | 2/12 | 14,858 | 7.9s | [report](reports/qwen4-lelabs-ab-2026-12-23.md) |
+
+Prompt A/B on the 8 hardest cases: control scored 4/8 blind with 9,354
+tokens; treatment scored 3/8 blind with 10,710 tokens. The added prompt cost
+was certain, the benefit was not, so it was rejected for the runner prompt.
+See [the A/B report](reports/qwen4-aas-lean-ab-hardest-2026-12-23.md).
+
+Raw ledgers for these runs are in `data/` beside the mining ledgers. Runtime
+and grammar differences matter: Basalt-protocol scores are not directly
+comparable with llama.cpp-protocol scores, and each report states its caveats.
+
+## Reproduce the public numbers
+
+No model weights or secrets are needed to recompute the mining summary:
+
+```sh
+python3 analysis/analyze_pairs.py
+python3 -m py_compile analysis/analyze_pairs.py harness/*.py
+```
+
+CI runs the same checks on every push and pull request. Model reruns require
+local weights and the runtime named in each report; weights are pinned by
+name/hash in reports rather than stored in this repo.
+
+## Roadmap
+
+See [`ROADMAP.md`](ROADMAP.md). Near-term work is held-out coverage,
+benchmark versioning, CI/reproducibility hardening, contributor docs, and
+release packaging. Contributions are welcome under
+[`CONTRIBUTING.md`](CONTRIBUTING.md).
+
+## Failure mining, 2026-12-19
 
 A capped queue mined verified failure pairs from Qwen4-35B-A3B (local, GGUF
 pinned in `harness/evidence/models.json` — weights are not in this repo):
@@ -57,7 +108,12 @@ support.
   reporting (`report.py`), regressions-as-signal basin retention (`basin.py`,
   see `harness/BASIN.md`), and the Lua ladder rung (`zio.rs`, a manual port of
   Lua 5.4.8 `lzio.c`; Lua's notice in `LUA-NOTICE`).
-- `reports/` — the pass@k study report, with the ranking caveats above.
+- `reports/` — pass@k, bake-off, and prompt A/B reports, with caveats stated
+  in each report.
+- `ROADMAP.md`, `CONTRIBUTING.md`, `CHANGELOG.md`, `SECURITY.md` — project
+  direction, contribution rules, release notes, and security reporting.
+- `llms.txt` — concise project summary for AI reviewers and maintainers
+  evaluating Revbench's purpose, evidence, and maintenance needs.
 
 ## Boundaries
 

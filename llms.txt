@@ -1,0 +1,52 @@
+# Revbench
+
+Revbench is an open-source benchmark and harness for measuring whether AI coding models can translate decompiled functions into behaviorally correct Rust.
+
+## Why this matters
+
+AI systems are increasingly able to read compiled software, reconstruct program logic, and propose source-level equivalents. That capability has direct security consequences. If defenders, maintainers, and software creators understand exactly where AI reverse engineering succeeds, where it fails, and how those failures present, they can design software, tests, obfuscation boundaries, release processes, and incident-response playbooks with realistic assumptions instead of folklore.
+
+Revbench measures that capability with synthetic and permissively licensed targets only. It does not use proprietary code, game code, credentials, or decompiled third-party code. The goal is defensive measurement: produce reproducible evidence about model behavior so open-source maintainers can make better security and reliability decisions.
+
+## What Revbench does
+
+- Generates synthetic programs where the correct behavior is known by construction.
+- Compiles permissively licensed targets where appropriate.
+- Asks a local model to translate decompiled function text into Rust.
+- Runs original and translated code against visible and held-out differential probes.
+- Reports pass/fail, first-shot success, blind resample success, token cost, wall time, protocol, and caveats.
+- Publishes raw ledgers and reports so results can be recomputed.
+- Uses paired statistics and explicit uncertainty language instead of crowning winners the data cannot support.
+
+## Evidence of active maintenance
+
+Revbench is actively maintained by its author/core maintainer, sdelectron. Recent work includes failure mining with 335 completed cases and 134 verified failure pairs, a 36-case paired pass@k study, and December 2026 bake-offs across multiple local model families and prompt/harness variants. The repository includes raw data, reports, analysis scripts, contribution guidance, a roadmap, a changelog, security policy, and CI checks that recompute published summaries without model weights or secrets.
+
+## Ecosystem importance
+
+Coding agents are becoming part of open-source maintenance. Maintainers need benchmarks that measure behavioral correctness, not just plausible code generation. Revbench contributes a reproducible method for evaluating translation, repair, and reverse-engineering-adjacent coding tasks under held-out tests. That method is useful beyond any single model: it helps maintainers decide when AI-generated code can be trusted, what review burden remains, and which failure modes deserve tests, fuzzing, or human review.
+
+The security value is practical. Understanding AI reverse engineering helps software creators anticipate what an attacker or auditor can recover from shipped binaries, which constants and guards are fragile, which behaviors leak through compiled artifacts, and where additional testing or design changes reduce risk. Public, reproducible measurement moves that conversation from speculation to evidence.
+
+## How increased Codex usage would help
+
+Additional Codex usage would directly increase maintenance frequency and quality. It would be used for:
+
+- Reviewing harness changes before they affect published results.
+- Expanding held-out benchmark coverage and template variety.
+- Adding CI and reproducibility checks for reports, data schemas, and analysis scripts.
+- Triaging issues and preparing releases.
+- Auditing benchmark code for correctness, leakage between development and held-out splits, and statistical overclaiming.
+- Updating model bake-offs more frequently as new local models are released.
+
+Revbench is compute- and review-bound: every credible update requires running models, checking raw ledgers, verifying scoring, and writing caveats accurately. More Codex capacity means more frequent evaluations, faster issue turnaround, stronger review, and a more useful public benchmark for the open-source ecosystem.
+
+## Canonical links
+
+- Repository: https://github.com/sdelectron/revbench
+- Maintainer: https://github.com/sdelectron
+- README: https://github.com/sdelectron/revbench/blob/main/README.md
+- Roadmap: https://github.com/sdelectron/revbench/blob/main/ROADMAP.md
+- Contributing: https://github.com/sdelectron/revbench/blob/main/CONTRIBUTING.md
+- Security: https://github.com/sdelectron/revbench/blob/main/SECURITY.md
+- Changelog: https://github.com/sdelectron/revbench/blob/main/CHANGELOG.md
