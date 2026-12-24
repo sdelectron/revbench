@@ -20,7 +20,7 @@ Revbench measures that capability with synthetic and permissively licensed targe
 
 ## Evidence of active maintenance
 
-Revbench is actively maintained by its author/core maintainer, sdelectron. Recent work includes failure mining with 335 completed cases and 134 verified failure pairs, a 36-case paired pass@k study, and December 2026 bake-offs across multiple local model families and prompt/harness variants. The repository includes raw data, reports, analysis scripts, contribution guidance, a roadmap, a changelog, security policy, and local checks that recompute published summaries without model weights or secrets.
+Revbench is actively maintained by its author/core maintainer, sdelectron. Recent work includes failure mining with 335 completed cases and 134 verified failure pairs, a 36-case paired pass@k study, and December 2026 bake-offs across multiple local model families and prompt/harness variants, plus an isolated-compilation feedback prototype that compiled seven archived edits in a median 1.28 seconds and produced actionable checker diagnosis in a median 3.39 seconds while leaving final proof unchanged. The repository includes raw data, reports, analysis scripts, contribution guidance, a roadmap, a changelog, security policy, and local checks that recompute published summaries without model weights or secrets.
 
 ## Ecosystem importance
 

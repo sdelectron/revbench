@@ -39,6 +39,15 @@ Raw ledgers for these runs are in `data/` beside the mining ledgers. Runtime
 and grammar differences matter: Basalt-protocol scores are not directly
 comparable with llama.cpp-protocol scores, and each report states its caveats.
 
+## Isolated compilation feedback, 2026-12-24
+
+A dependency-limited isolated compilation prototype compiled seven archived
+edits in a median **1.28s** and produced an actionable checker diagnosis in a
+median **3.39s**, versus a previous release-build median of **397.79s**.
+Contention differed between measurements, so no controlled speedup ratio is
+claimed. Final Cargo compilation and independent proof remain unchanged. See
+[the isolated-compilation report](reports/isolated-compilation-feedback-2026-12-24.md).
+
 ## Reproduce the public numbers
 
 No model weights or secrets are needed to recompute the mining summary:
