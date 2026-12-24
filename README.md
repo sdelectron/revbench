@@ -48,7 +48,7 @@ python3 analysis/analyze_pairs.py
 python3 -m py_compile analysis/analyze_pairs.py harness/*.py
 ```
 
-CI runs the same checks on every push and pull request. Model reruns require
+The same checks can be run locally before publishing updates. Model reruns require
 local weights and the runtime named in each report; weights are pinned by
 name/hash in reports rather than stored in this repo.
 

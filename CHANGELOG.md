@@ -7,7 +7,7 @@
   and a hardest-case prompt A/B.
 - Updated README with a results table, reproduction commands, roadmap links,
   and explicit small-sample caveats.
-- Added contributing, roadmap, security, and CI documentation/checks.
+- Added contributing, roadmap, security, and reproducibility documentation/checks.
 
 ## 2026-12-19
 
